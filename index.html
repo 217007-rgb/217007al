@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>大明風華：貨幣與飲食文化學習網</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700&display=swap');
+        body {
+            font-family: 'Noto Serif TC', serif;
+            scroll-behavior: smooth;
+        }
+        .quiz-option:hover {
+            border-color: #d97706;
+            background-color: #fffbeb;
+        }
+        .correct {
+            background-color: #d1fae5 !important;
+            border-color: #10b981 !important;
+        }
+        .incorrect {
+            background-color: #fee2e2 !important;
+            border-color: #ef4444 !important;
+        }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-900">
+
+    <!-- Header -->
+    <header class="bg-amber-900 text-amber-50 py-12 text-center shadow-lg">
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">大明風華</h1>
+        <p class="text-xl opacity-90">探索明朝的貨幣轉革與舌尖上的演變</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 bg-white shadow-md z-50">
+        <div class="max-w-4xl mx-auto flex justify-around p-4 font-bold text-amber-900">
+            <a href="#currency" class="hover:text-amber-600">貨幣制度</a>
+            <a href="#diet" class="hover:text-amber-600">飲食文化</a>
+            <a href="#quiz" class="hover:text-amber-600">知識測驗</a>
+        </div>
+    </nav>
+
+    <main class="max-w-4xl mx-auto px-6 py-12 space-y-24">
+
+        <!-- Currency Section -->
+        <section id="currency" class="space-y-6">
+            <h2 class="text-3xl font-bold border-b-4 border-amber-600 pb-2 inline-block">貨幣制度：從紙幣到白銀</h2>
+            <div class="grid md:grid-cols-2 gap-8 items-start">
+                <div class="space-y-4">
+                    <h3 class="text-2xl font-semibold text-amber-800">大明寶鈔的興衰</h3>
+                    <p class="leading-relaxed text-lg text-stone-700">
+                        明初，朱元璋推行「大明寶鈔」，嚴禁民間使用金銀交易。然而因缺乏準備金且過度印行，導致嚴重的通貨膨脹，價值最終「如紙一般」。
+                    </p>
+                    <div class="bg-amber-100 p-4 rounded-lg border-l-4 border-amber-600 italic text-stone-600">
+                        「積之如山，價值如紙」—— 描述寶鈔貶值的慘狀。
+                    </div>
+                </div>
+                <div class="space-y-4">
+                    <h3 class="text-2xl font-semibold text-amber-800">一條鞭法與白銀時代</h3>
+                    <p class="leading-relaxed text-lg text-stone-700">
+                        張居正推行「一條鞭法」，將繁瑣稅項併為一項並折銀繳納，這正式確立了中國長達數百年的「銀本位」經濟格局。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Diet Section -->
+        <section id="diet" class="space-y-12">
+            <h2 class="text-3xl font-bold border-b-4 border-amber-600 pb-2 inline-block">飲食習慣：從簡樸到奢華</h2>
+            
+            <!-- Imperial Diet -->
+            <div class="space-y-6">
+                <h3 class="text-2xl font-semibold text-amber-800">皇室御膳</h3>
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-stone-200">
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <span class="bg-amber-600 text-white rounded-full px-3 py-1 mr-4 shrink-0">1</span>
+                            <div>
+                                <strong class="text-xl">四菜一湯：</strong>
+                                <p class="text-stone-600 mt-1">朱元璋制定的簡樸標準，包含炒蘿蔔、韭菜、青菜與豆腐湯。</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="bg-amber-600 text-white rounded-full px-3 py-1 mr-4 shrink-0">2</span>
+                            <div>
+                                <strong class="text-xl">尚膳監：</strong>
+                                <p class="text-stone-600 mt-1">宮中專門機構，負責皇帝的飲食與食品安全（試毒流程）。</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Commoners' Diet -->
+            <div class="space-y-6">
+                <h3 class="text-2xl font-semibold text-amber-800">民間餐桌與美洲作物</h3>
+                <p class="leading-relaxed text-lg text-stone-700">
+                    明朝中後期，受地理大發現影響，<strong>番薯、玉米、馬鈴薯、辣椒</strong>等作物傳入中國。
+                </p>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <div class="text-center p-4 bg-stone-100 rounded shadow-inner">
+                        <div class="text-3xl mb-2">🍠</div>
+                        <div class="font-bold">番薯</div>
+                    </div>
+                    <div class="text-center p-4 bg-stone-100 rounded shadow-inner">
+                        <div class="text-3xl mb-2">🌽</div>
+                        <div class="font-bold">玉米</div>
+                    </div>
+                    <div class="text-center p-4 bg-stone-100 rounded shadow-inner">
+                        <div class="text-3xl mb-2">🌶️</div>
+                        <div class="font-bold">辣椒</div>
+                    </div>
+                    <div class="text-center p-4 bg-stone-100 rounded shadow-inner">
+                        <div class="text-3xl mb-2">🥜</div>
+                        <div class="font-bold">花生</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quiz Section -->
+        <section id="quiz" class="space-y-8 bg-amber-50 p-8 rounded-2xl shadow-inner border border-amber-100">
+            <div class="text-center">
+                <h2 class="text-3xl font-bold text-amber-900">知識測驗</h2>
+                <p class="text-stone-600 mt-2">檢測你對明朝文化的了解程度</p>
+            </div>
+
+            <div id="quiz-container" class="space-y-12">
+                <!-- Questions will be injected here by JS -->
+            </div>
+
+            <div class="text-center py-10 border-t border-amber-200">
+                <button onclick="calculateScore()" class="bg-amber-800 text-white px-10 py-4 rounded-full text-xl font-bold hover:bg-amber-700 transition">
+                    提交答案
+                </button>
+                <div id="score-result" class="mt-6 text-2xl font-bold text-amber-900 hidden"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-stone-800 text-stone-400 py-8 text-center mt-24">
+        <p>© 大明文化學習資源中心</p>
+    </footer>
+
+    <script>
+        const quizData = [
+            {
+                question: "1. 明朝初期由政府發行，但後來因過度印行而導致嚴重通貨膨脹的紙幣名稱為何？",
+                options: ["大明寶鈔", "交子", "中統元寶交鈔", "大清寶鈔"],
+                correct: 0,
+                rationale: "這是明太祖朱元璋時期發行的法定紙幣，旨在加強中央集權，但因缺乏準備金而崩潰。"
+            },
+            {
+                question: "2. 明朝中後期，哪一項新政的推行正式確立了白銀在中國的「銀本位」經濟格局？",
+                options: ["兩稅法", "一條鞭法", "攤丁入畝", "租庸調製"],
+                correct: 1,
+                rationale: "張居正推行一條鞭法，規定賦稅一律折銀繳納，使白銀成為官方認可的通用貨幣。"
+            },
+            {
+                question: "3. 明太祖朱元璋在位初期，對民間使用金銀交易採取什麼態度？",
+                options: ["全面鼓勵使用", "嚴格禁止", "僅限於對外貿易", "視區域而定"],
+                correct: 1,
+                rationale: "為了推廣「大明寶鈔」，朱元璋曾下令嚴禁民間以金銀進行貿易。"
+            },
+            {
+                question: "4. 傳說中明太祖朱元璋規定的皇宮伙食「四菜一湯」中，不包含下列哪一項？",
+                options: ["炒蘿蔔", "兩碗青菜", "紅燒燕窩", "豆腐湯"],
+                correct: 2,
+                rationale: "燕窩是中後期奢華飲食的代表，與朱元璋推崇的簡樸風格完全相反。"
+            },
+            {
+                question: "5. 明朝中後期，哪些原本產於美洲的作物傳入中國，解決了大量底層百姓的溫飽問題？",
+                options: ["小麥與大麥", "番薯、玉米、馬鈴薯", "水稻與高粱", "大豆與茶葉"],
+                correct: 1,
+                rationale: "這些高產作物在明末傳入，耐旱且適應力強，支撐了人口增長。"
+            },
+            {
+                question: "6. 辣椒在明朝中後期傳入中國後，對中國人的飲食習慣產生了什麼重大影響？",
+                options: ["完全取代了鹽的地位", "讓川菜、湘菜的辣味風格開始萌芽", "只被當作觀賞植物，無人食用", "僅限於北方人食用"],
+                correct: 1,
+                rationale: "辣椒傳入後，逐漸取代了古代的薑、茱萸等辣味來源，形成了現代川湘菜的基礎。"
+            },
+            {
+                question: "7. 明朝宮廷中負責管理皇帝伙食的專門機構名稱為何？",
+                options: ["御膳房", "尚膳監", "太僕寺", "光祿寺"],
+                correct: 1,
+                rationale: "明朝由宦官組成的「尚膳監」負責宮廷飲食。"
+            },
+            {
+                question: "8. 隆慶皇帝朱載垕有一項與其地位極不相稱的特殊飲食愛好，請問是什麼？",
+                options: ["山珍海味", "驢腸", "西域水果", "長生不老藥"],
+                correct: 1,
+                rationale: "隆慶帝對民間小吃驢腸情有獨鍾，這在宮廷中顯得十分獨特。"
+            },
+            {
+                question: "9. 明朝平民飲食中存在明顯的南北差異，北方人的主食主要由什麼構成？",
+                options: ["米飯與糯米", "饅頭、餅與麵條", "魚蝦與貝類", "番薯與玉米"],
+                correct: 1,
+                rationale: "北方氣候適合種植小麥，因此形成了以麵食為主的飲食結構。"
+            },
+            {
+                question: "10. 明朝皇帝用餐時（稱為「傳膳」），為了確保安全會有哪些程序？",
+                options: ["隨機分給宮女先行食用", "由太監試毒並使用銀牌檢驗", "完全由皇帝親自烹飪", "餐前進行長時間的祈禱"],
+                correct: 1,
+                rationale: "這是古代皇室為了防範投毒而建立的嚴格安檢制度，銀器被認為能檢測特定毒素。"
+            }
+        ];
+
+        function renderQuiz() {
+            const container = document.getElementById('quiz-container');
+            container.innerHTML = quizData.map((q, qIndex) => `
+                <div class="bg-white p-6 rounded-xl shadow-sm space-y-4" id="q-block-${qIndex}">
+                    <h4 class="text-xl font-bold text-stone-800">${q.question}</h4>
+                    <div class="grid gap-3">
+                        ${q.options.map((opt, oIndex) => `
+                            <button onclick="selectOption(${qIndex}, ${oIndex})" 
+                                    class="quiz-option text-left p-4 border-2 border-stone-200 rounded-lg transition-all"
+                                    data-q="${qIndex}" data-o="${oIndex}">
+                                ${opt}
+                            </button>
+                        `).join('')}
+                    </div>
+                    <div id="rationale-${qIndex}" class="hidden p-4 bg-stone-50 rounded-lg text-sm italic text-stone-600 border-l-4 border-stone-300 mt-2">
+                        <strong>解析：</strong> ${q.rationale}
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        const userAnswers = new Array(quizData.length).fill(null);
+
+        function selectOption(qIndex, oIndex) {
+            userAnswers[qIndex] = oIndex;
+            const options = document.querySelectorAll(`[data-q="${qIndex}"]`);
+            options.forEach(opt => {
+                opt.classList.remove('border-amber-600', 'bg-amber-50');
+            });
+            options[oIndex].classList.add('border-amber-600', 'bg-amber-50');
+        }
+
+        function calculateScore() {
+            let score = 0;
+            quizData.forEach((q, i) => {
+                const rationaleEl = document.getElementById(`rationale-${i}`);
+                rationaleEl.classList.remove('hidden');
+                
+                const options = document.querySelectorAll(`[data-q="${i}"]`);
+                options.forEach((opt, oIndex) => {
+                    opt.disabled = true;
+                    if (oIndex === q.correct) {
+                        opt.classList.add('correct');
+                    }
+                    if (userAnswers[i] === oIndex && oIndex !== q.correct) {
+                        opt.classList.add('incorrect');
+                    }
+                });
+
+                if (userAnswers[i] === q.correct) {
+                    score++;
+                }
+            });
+
+            const resultEl = document.getElementById('score-result');
+            resultEl.innerText = `測驗結束！您的得分是：${score} / ${quizData.length}`;
+            resultEl.classList.remove('hidden');
+            resultEl.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        window.onload = renderQuiz;
+    </script>
+</body>
+</html>
